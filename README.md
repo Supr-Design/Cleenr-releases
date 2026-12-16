@@ -3,7 +3,8 @@
 Cleenr is a disk cleanup and storage app for macOS. It maps what fills your disk, finds caches, developer
 files, large and duplicate files, and moves what you choose to the Trash so you can restore it.
 
-This repository only hosts the signed installer. The source code is not public.
+This repository only hosts the signed installer and the website at
+**[supr-design.github.io/Cleenr-releases](https://supr-design.github.io/Cleenr-releases/)**. The source code is not public.
 
 ## Download
 

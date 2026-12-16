@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cleenr — Find what fills your Mac. Clear it safely.</title>
+  <meta name="description" content="Cleenr maps what fills your Mac, finds caches, developer files, duplicates and old installers, says how safe each is to remove, and moves what you choose to the Trash.">
+  <meta property="og:title" content="Cleenr — Find what fills your Mac">
+  <meta property="og:description" content="A disk cleanup app for macOS that shows where your space went and clears it safely.">
+  <meta property="og:image" content="assets/icon-512.png">
+  <meta name="theme-color" content="#121212">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;800;900&family=Geist+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="page">
+
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#top" aria-label="Cleenr home">
+      <img src="assets/favicon.png" alt="" width="28" height="28">
+      <span>Cleenr</span>
+    </a>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#inside">Inside</a>
+      <a href="#privacy">Privacy</a>
+    </div>
+    <a class="btn btn-ink nav-cta" href="https://github.com/Supr-Design/Cleenr-releases/releases/latest/download/Cleenr.pkg">Download</a>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero-word" aria-hidden="true">CLEENR</div>
+    <div class="hero-copy">
+      <p class="micro reveal-up"><span class="sq sq-red"></span>Disk utility for macOS</p>
+      <h1 class="hero-title reveal-up">Find what fills your Mac. <span class="nowrap">Clear it <span class="inline-rings" aria-hidden="true"></span> safely.</span></h1>
+      <p class="hero-lede reveal-up">Cleenr maps your disk as rings, finds the caches, build folders, duplicates and installers you forgot about, tells you how safe each one is to remove, and moves only what you choose to the Trash.</p>
+      <div class="hero-actions reveal-up">
+        <a class="btn btn-paper" href="https://github.com/Supr-Design/Cleenr-releases/releases/latest/download/Cleenr.pkg">Download for macOS&nbsp;&nbsp;&gt;&gt;&gt;</a>
+        <a class="btn btn-outline" href="#how">See how it works</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg class="rings" id="hero-rings" viewBox="-300 -300 600 600"></svg>
+      <div class="crosshair c1"></div><div class="crosshair c2"></div><div class="crosshair c3"></div>
+    </div>
+  </header>
+
+  <div class="spec-strip">
+    <span><span class="sq sq-green"></span>macOS 15.6 or later</span>
+    <span>Apple Silicon and Intel</span>
+    <span>Signed and notarized by Apple</span>
+    <span>Free download</span>
+  </div>
+
+  <section class="marquee" aria-label="Things Cleenr finds">
+    <div class="marquee-track">
+      <span>DerivedData</span><i>///</i><span>node_modules</span><i>///</i><span>Docker images</span><i>///</i><span>Browser caches</span><i>///</i><span>iOS simulators</span><i>///</i><span>Android emulators</span><i>///</i><span>Duplicates</span><i>///</i><span>Old installers</span><i>///</i><span>Device backups</span><i>///</i><span>Mail attachments</span><i>///</i>
+    </div>
+  </section>
+
+  <section class="statement">
+    <p class="scrub" id="statement">Most of a full disk is not your photos. It is caches that rebuild themselves, build folders from projects you closed months ago, simulators you never open and copies of copies. Cleenr shows you where they are, says how safe each one is to remove, and keeps everything it clears in the Trash until you decide.</p>
+  </section>
+
+  <section class="features" id="features">
+    <div class="section-head">
+      <h2 class="h2">One map. <span class="muted">Every corner of the disk.</span></h2>
+      <p class="lede">Seventeen sections, one way of working: measure, review, clear. Here is what that looks like.</p>
+    </div>
+    <div class="bento">
+      <article class="card card-map">
+        <header class="card-head"><h3>Disk Map</h3><span class="micro">Point at a ring. Click a folder.</span></header>
+        <div class="map-demo">
+          <svg class="rings" id="demo-rings" viewBox="-300 -300 600 600" role="img" aria-label="Interactive disk map example"></svg>
+          <div class="map-tip" id="map-tip" hidden></div>
+        </div>
+        <div class="map-foot">
+          <span class="micro" id="map-path">Home</span>
+          <span class="micro">Example data</span>
+        </div>
+      </article>
+
+      <article class="card card-safety">
+        <header class="card-head"><h3>Four levels of safe</h3></header>
+        <ul class="levels">
+          <li><span class="sq" style="background:var(--safe)"></span><b>Safe</b><em>Rebuilds itself</em></li>
+          <li><span class="sq" style="background:var(--caution)"></span><b>Caution</b><em>Downloads again</em></li>
+          <li><span class="sq" style="background:var(--risky)"></span><b>Risky</b><em>May hold your work</em></li>
+          <li><span class="sq" style="background:var(--danger)"></span><b>Dangerous</b><em>Never selected for you</em></li>
+        </ul>
+      </article>
+
+      <article class="card card-restore">
+        <header class="card-head"><h3>Changed your mind?</h3></header>
+        <p>Everything goes to the Trash first. History lists each cleanup and puts items back where they were.</p>
+        <div class="restore-row">
+          <span class="mono">Old Projects/build</span>
+          <button class="btn btn-mini" type="button" id="restore-btn">Restore</button>
+        </div>
+      </article>
+
+      <article class="card card-dev">
+        <header class="card-head"><h3>Built for developers</h3><span class="micro">Example Mac</span></header>
+        <ul class="bars" id="dev-bars">
+          <li data-size="38.2" style="--c:var(--s1)"><span>Xcode DerivedData</span><i></i><b>38.2 GB</b></li>
+          <li data-size="31.0" style="--c:var(--s2)"><span>node_modules, 24 projects</span><i></i><b>31.0 GB</b></li>
+          <li data-size="22.4" style="--c:var(--s3)"><span>iOS simulators</span><i></i><b>22.4 GB</b></li>
+          <li data-size="20.9" style="--c:var(--s5)"><span>Docker build cache</span><i></i><b>20.9 GB</b></li>
+          <li data-size="9.8" style="--c:var(--s4)"><span>Gradle and Maven</span><i></i><b>9.8 GB</b></li>
+        </ul>
+      </article>
+
+      <article class="card card-docker">
+        <header class="card-head"><h3>Docker, carefully</h3></header>
+        <p>Unused images, stopped containers and build cache can be selected together. Volumes never are: each one is ticked by hand, and a volume a container uses is locked.</p>
+        <ul class="checks">
+          <li><span class="box on"></span>Build cache<em>Safe</em></li>
+          <li><span class="box on"></span>postgres:15 image<em>Caution</em></li>
+          <li><span class="box lock"></span>app_data volume<em>In use</em></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="flow" id="how">
+    <div class="flow-pin">
+      <h2 class="h2">From full to free in four moves.</h2>
+      <p class="lede">No background scanning, no surprises. You start each step, and you can stop at any of them.</p>
+      <div class="flow-progress" aria-hidden="true"><span id="flow-bar"></span></div>
+    </div>
+    <div class="flow-steps">
+      <article class="step">
+        <div class="step-art art-scan">
+          <div class="meter"><i></i><i></i><i></i><i></i><i></i></div>
+          <span class="mono">Scanning · 41,208 folders read</span>
+        </div>
+        <h3>Scan when you say so.</h3>
+        <p>Cleenr reads nothing until you press Scan. macOS asks once for the folders it needs, or you grant Full Disk Access and skip the questions. A full home folder takes seconds, read in parallel across every core.</p>
+      </article>
+      <article class="step">
+        <div class="step-art art-map"><svg class="rings" id="step-rings" viewBox="-300 -300 600 600"></svg></div>
+        <h3>See it as rings.</h3>
+        <p>The open folder sits in the middle, what is inside it around it, two levels deep. A segment's angle is its share. Your last map is saved, so it is there the next time you open Cleenr.</p>
+      </article>
+      <article class="step">
+        <div class="step-art art-review">
+          <div class="review-row"><span class="box on"></span><span>Safari cache</span><em style="--c:var(--safe)">Safe</em><b>2.1 GB</b></div>
+          <div class="review-row"><span class="box on"></span><span>DerivedData</span><em style="--c:var(--safe)">Safe</em><b>38.2 GB</b></div>
+          <div class="review-row"><span class="box"></span><span>~/.m2 repository</span><em style="--c:var(--risky)">Risky</em><b>4.6 GB</b></div>
+          <div class="review-row"><span class="box"></span><span>Android SDK</span><em style="--c:var(--caution)">Managed</em><b>11.3 GB</b></div>
+        </div>
+        <h3>Review by risk.</h3>
+        <p>Every item carries a level and a reason. Presets select only what is Safe, or Safe and Caution. Anything another tool manages, like an SDK, opens in that tool instead.</p>
+      </article>
+      <article class="step">
+        <div class="step-art art-clear">
+          <span class="micro">Reclaimed</span>
+          <span class="big-figure" id="reclaimed">0.0 GB</span>
+          <div class="trash-line"><span class="sq sq-red"></span><span class="mono">Moved to Trash · restore from History</span></div>
+        </div>
+        <h3>Clear to the Trash.</h3>
+        <p>Selected items move to the Trash and into History, where one click puts them back. Docker removals are the only permanent ones, and Cleenr says so before you confirm.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="inside" id="inside">
+    <div class="section-head">
+      <h2 class="h2">Seventeen sections. <span class="muted">Four groups.</span></h2>
+    </div>
+    <div class="accordion" role="list">
+      <article class="slice" role="listitem" tabindex="0" style="--c:var(--s1)">
+        <div class="slice-spine"><span class="sq"></span><h3>Overview</h3></div>
+        <div class="slice-body">
+          <p>See the whole disk at a glance: live capacity, what each category uses, CPU and memory, the largest apps, folders and files, and the Disk Map.</p>
+          <ul><li>Dashboard</li><li>Storage Monitor</li><li>Disk Map</li></ul>
+        </div>
+      </article>
+      <article class="slice" role="listitem" tabindex="0" style="--c:var(--s3)">
+        <div class="slice-spine"><span class="sq"></span><h3>Cleanup</h3></div>
+        <div class="slice-body">
+          <p>Remove apps with their leftovers, and find large files, duplicates confirmed by content, files you have not opened in months, caches, attachments and old device backups.</p>
+          <ul><li>App Remover</li><li>Large Files</li><li>Duplicates</li><li>Old Files</li><li>Cache Manager</li><li>Attachments</li><li>Device Backups</li></ul>
+        </div>
+      </article>
+      <article class="slice" role="listitem" tabindex="0" style="--c:var(--s2)">
+        <div class="slice-spine"><span class="sq"></span><h3>Developer</h3></div>
+        <div class="slice-body">
+          <p>Xcode, simulators and Android emulators, npm, Gradle, Maven and other package stores, Docker, and the build folders inside the project folders you choose.</p>
+          <ul><li>Dev Tools</li><li>Package Manager</li><li>VM and Simulators</li><li>Docker Cleanup</li><li>Build Files</li></ul>
+        </div>
+      </article>
+      <article class="slice" role="listitem" tabindex="0" style="--c:var(--s5)">
+        <div class="slice-spine"><span class="sq"></span><h3>Keep it clean</h3></div>
+        <div class="slice-body">
+          <p>Free space in the menu bar, a warning before the disk fills, optional scheduled scans that only report, and a history of every cleanup you can undo.</p>
+          <ul><li>History</li><li>Menu bar</li><li>Scheduled scans</li><li>Settings</li></ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="privacy" id="privacy">
+    <div class="privacy-grid">
+      <h2 class="h2">Your files stay yours.</h2>
+      <ul class="privacy-list">
+        <li><b>Nothing runs at launch.</b><span>Cleenr opens on your last saved results and reads nothing new until you press Scan.</span></li>
+        <li><b>No account, no tracking.</b><span>Scans happen on your Mac. Nothing about your files leaves it.</span></li>
+        <li><b>One question a day.</b><span>Cleenr asks GitHub once a day whether a newer version is out. You can turn that off in Settings.</span></li>
+        <li><b>Nothing permanent by surprise.</b><span>Removals go to the Trash unless you choose otherwise, and Cleenr asks before anything leaves your drive.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="cta" id="download">
+    <div class="cta-inner">
+      <h2 class="cta-title">Make room.</h2>
+      <div class="cta-side">
+        <p>Free for macOS 15.6 or later, on Apple Silicon and Intel. Signed with a Developer ID and notarized by Apple.</p>
+        <div class="hero-actions">
+          <a class="btn btn-paper" href="https://github.com/Supr-Design/Cleenr-releases/releases/latest/download/Cleenr.pkg">Download Cleenr.pkg&nbsp;&nbsp;&gt;&gt;&gt;</a>
+          <a class="btn btn-outline-light" href="https://github.com/Supr-Design/Cleenr-releases/releases/latest">Release notes</a>
+        </div>
+        <p class="micro cta-note">Each release lists its SHA-256 checksum. Check a download with <code>shasum -a 256 Cleenr.pkg</code>.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <img src="assets/icon-512.png" alt="Cleenr app icon" width="72" height="72">
+      <div>
+        <b>Cleenr</b>
+        <span class="micro">Disk utility for macOS</span>
+      </div>
+    </div>
+    <p class="footer-note">Cleenr is provided without warranty. Removing files can cause data loss or stop apps from working. Back up important files and review your selections before deleting.</p>
+    <div class="footer-links">
+      <a href="https://github.com/Supr-Design/Cleenr-releases/releases">All releases</a>
+      <a href="https://github.com/Supr-Design/Cleenr-releases#readme">Read me</a>
+    </div>
+  </footer>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
