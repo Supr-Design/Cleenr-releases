@@ -311,3 +311,16 @@ code { font-family: var(--mono); font-size: 0.95em; background: var(--inset); pa
 }
 
 .map-tip[hidden] { display: none; }
+
+/* What's new, filled from latest.json */
+.notes { padding: 140px var(--gutter) 160px; border-top: 1px solid var(--rule); }
+.notes-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(30px, 5vw, 90px); }
+.notes-body { border-top: 1px solid var(--rule); padding-top: 10px; }
+.notes-body h4 { font-family: var(--mono); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 26px 0 8px; }
+.notes-body ul { list-style: none; }
+.notes-body li { padding: 14px 0 14px 22px; border-bottom: 1px solid var(--hair); position: relative; color: #c9c9c9; }
+.notes-body li::before { content: ""; position: absolute; left: 0; top: 22px; width: 8px; height: 8px; background: var(--accent); }
+.notes-body li strong { color: var(--ink); }
+.notes-body a { color: var(--ink); }
+.sha { word-break: break-all; }
+@media (max-width: 980px) { .notes-grid { grid-template-columns: minmax(0, 1fr); } }

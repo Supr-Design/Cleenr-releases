@@ -1,0 +1,9 @@
+{
+  "version": "3.1.0",
+  "published": "2026-12-16T18:02:01Z",
+  "installer": "https://supr-design.github.io/Cleenr-releases/downloads/Cleenr.pkg",
+  "page": "https://supr-design.github.io/Cleenr-releases/#download",
+  "sha256": "a3a12ce689ed08d9951b0302d6fc474c2f8a8038e28f0675a516ec970f30f649",
+  "minimumSystemVersion": "15.6",
+  "notes": "## What's new\n\n- **New app icon.** The disk map's rings in Cleenr's colours, cut open into a C.\n- **No permission prompts at launch.** Cleenr reads nothing until you press Scan. macOS asks for folder access only then, and the first scan explains what it will read.\n- **Results are ready when you open Cleenr.** Dashboard, Storage Monitor and Disk Map show your last results straight away. A thin line says when they were measured and offers a refresh; it turns red after a day. Old results stay on screen while a refresh runs.\n- **Live capacity.** Used and free space on the Dashboard are always current; the category breakdown comes from the last scan.\n- **Disk Map is rings only.** Point at any ring to see its name, size, what it is and its share of the folder. Clicking a row in the list does what clicking its ring does: folders open, files are selected.\n- **Largest items first.** Storage Monitor lists the largest apps, folders and files right under the capacity figures.\n- **Update checks.** Once a day Cleenr looks for a newer version and shows a notice in the sidebar and menu bar. Turn it off in Settings \u2192 Updates. Nothing is downloaded or installed automatically.\n\n## Changes\n\n- Notifications are requested only when you turn on a low-space warning or scheduled scans, and Settings shows when they're off.\n- The cleanup reminder is now first in Settings.\n- The \"Refresh Dashboard on launch\" setting is gone, since scanning at launch triggered permission prompts."
+}

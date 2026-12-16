@@ -267,6 +267,36 @@
   });
   pathLabel.textContent = breadcrumb(HOME);
 
+  /* Version, checksum and notes come from latest.json, the same file the app checks. */
+  function escapeHTML(text) {
+    return text.replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; });
+  }
+  function inline(text) {
+    return escapeHTML(text).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/`(.+?)`/g, "<code>$1</code>");
+  }
+  function renderNotes(markdown) {
+    var html = "", inList = false;
+    markdown.split("\n").forEach(function (line) {
+      if (/^\s*-\s+/.test(line)) {
+        if (!inList) { html += "<ul>"; inList = true; }
+        html += "<li>" + inline(line.replace(/^\s*-\s+/, "")) + "</li>";
+        return;
+      }
+      if (inList) { html += "</ul>"; inList = false; }
+      if (/^#{2,4}\s+/.test(line)) html += "<h4>" + inline(line.replace(/^#+\s+/, "")) + "</h4>";
+      else if (line.trim()) html += "<p>" + inline(line) + "</p>";
+    });
+    return html + (inList ? "</ul>" : "");
+  }
+  fetch("latest.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (latest) {
+    if (!latest) return;
+    var date = latest.published ? new Date(latest.published).toLocaleDateString(undefined, { year: "numeric", month: "long", day: "numeric" }) : "";
+    document.getElementById("cta-version").textContent = "Version " + latest.version + (date ? " · " + date : "");
+    document.getElementById("cta-sha").textContent = latest.sha256 || "";
+    document.getElementById("notes-meta").textContent = "Cleenr " + latest.version + (date ? ", released " + date : "") + ".";
+    if (latest.notes) document.getElementById("notes-body").innerHTML = renderNotes(latest.notes);
+  }).catch(function () {});
+
   /* Restore button in the bento. */
   var restoreBtn = document.getElementById("restore-btn");
   restoreBtn.addEventListener("click", function () {

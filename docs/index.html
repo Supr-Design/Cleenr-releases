@@ -29,7 +29,7 @@
       <a href="#inside">Inside</a>
       <a href="#privacy">Privacy</a>
     </div>
-    <a class="btn btn-ink nav-cta" href="https://github.com/Supr-Design/Cleenr-releases/releases/latest/download/Cleenr.pkg">Download</a>
+    <a class="btn btn-ink nav-cta" href="downloads/Cleenr.pkg" download>Download</a>
   </nav>
 
   <header class="hero" id="top">
@@ -40,7 +40,7 @@
       <h1 class="hero-title reveal-up">Find what fills your Mac. <span class="nowrap">Clear it <span class="inline-rings" aria-hidden="true"></span> safely.</span></h1>
       <p class="hero-lede reveal-up">Cleenr maps your disk as rings, finds the caches, build folders, duplicates and installers you forgot about, tells you how safe each one is to remove, and moves only what you choose to the Trash.</p>
       <div class="hero-actions reveal-up">
-        <a class="btn btn-paper" href="https://github.com/Supr-Design/Cleenr-releases/releases/latest/download/Cleenr.pkg">Download for macOS&nbsp;&nbsp;&gt;&gt;&gt;</a>
+        <a class="btn btn-paper" href="downloads/Cleenr.pkg" download>Download for macOS&nbsp;&nbsp;&gt;&gt;&gt;</a>
         <a class="btn btn-outline" href="#how">See how it works</a>
       </div>
     </div>
@@ -223,10 +223,22 @@
       <div class="cta-side">
         <p>Free for macOS 15.6 or later, on Apple Silicon and Intel. Signed with a Developer ID and notarized by Apple.</p>
         <div class="hero-actions">
-          <a class="btn btn-paper" href="https://github.com/Supr-Design/Cleenr-releases/releases/latest/download/Cleenr.pkg">Download Cleenr.pkg&nbsp;&nbsp;&gt;&gt;&gt;</a>
-          <a class="btn btn-outline-light" href="https://github.com/Supr-Design/Cleenr-releases/releases/latest">Release notes</a>
+          <a class="btn btn-paper" href="downloads/Cleenr.pkg" download>Download Cleenr.pkg&nbsp;&nbsp;&gt;&gt;&gt;</a>
+          <a class="btn btn-outline-light" href="#whats-new">What's new</a>
         </div>
-        <p class="micro cta-note">Each release lists its SHA-256 checksum. Check a download with <code>shasum -a 256 Cleenr.pkg</code>.</p>
+        <p class="micro cta-note"><span id="cta-version">Latest version</span><br>SHA-256 <span id="cta-sha" class="sha">see latest.json</span><br>Check a download with <code>shasum -a 256 Cleenr.pkg</code>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="notes" id="whats-new">
+    <div class="notes-grid">
+      <div>
+        <h2 class="h2">What's new</h2>
+        <p class="lede" id="notes-meta">The latest version's notes.</p>
+      </div>
+      <div class="notes-body" id="notes-body">
+        <p>Read the notes in <a href="latest.json">latest.json</a>.</p>
       </div>
     </div>
   </section>
@@ -241,7 +253,7 @@
     </div>
     <p class="footer-note">Cleenr is provided without warranty. Removing files can cause data loss or stop apps from working. Back up important files and review your selections before deleting.</p>
     <div class="footer-links">
-      <a href="https://github.com/Supr-Design/Cleenr-releases/releases">All releases</a>
+      <a href="latest.json">Version info</a>
       <a href="https://github.com/Supr-Design/Cleenr-releases#readme">Read me</a>
     </div>
   </footer>
