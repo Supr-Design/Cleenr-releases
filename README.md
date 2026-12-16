@@ -1,0 +1,31 @@
+# Cleenr
+
+Cleenr is a disk cleanup and storage app for macOS. It maps what fills your disk, finds caches, developer
+files, large and duplicate files, and moves what you choose to the Trash so you can restore it.
+
+This repository only hosts the signed installer. The source code is not public.
+
+## Download
+
+Get the latest `Cleenr.pkg` from **[Releases](https://github.com/Supr-Design/Cleenr-releases/releases/latest)**.
+
+- Requires macOS 15.6 or later, on Apple Silicon or Intel.
+- The app and installer are signed with a Developer ID and notarized by Apple.
+- Cleenr checks this page for new versions and tells you when one is available.
+
+Each release lists the installer's SHA-256 checksum. To check a download:
+
+```bash
+shasum -a 256 ~/Downloads/Cleenr.pkg
+pkgutil --check-signature ~/Downloads/Cleenr.pkg
+```
+
+## Before you clean up
+
+Cleenr is provided without warranty. Removing files can cause data loss or stop apps from working. Back up
+important files and review your selections before deleting. Permanent deletion skips the Trash.
+
+## Permissions
+
+Cleenr reads nothing until you press Scan. macOS then asks for access to folders such as Desktop, Documents
+and Downloads. Granting Full Disk Access in System Settings answers all of those at once.
