@@ -283,7 +283,11 @@
         return;
       }
       if (inList) { html += "</ul>"; inList = false; }
-      if (/^#{2,4}\s+/.test(line)) html += "<h4>" + inline(line.replace(/^#+\s+/, "")) + "</h4>";
+      if (/^#{2,4}\s+/.test(line)) {
+        var heading = line.replace(/^#+\s+/, "");
+        // The section already says "What's new".
+        if (!/^what.s new$/i.test(heading.trim())) html += "<h4>" + inline(heading) + "</h4>";
+      }
       else if (line.trim()) html += "<p>" + inline(line) + "</p>";
     });
     return html + (inList ? "</ul>" : "");
